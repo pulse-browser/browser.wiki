@@ -15,10 +15,10 @@ Next, [install Git](https://git-scm.com/download/win). You will need to set the 
 - Configuring the line ending conversions must be: Checkout as-is, commit as-is
 - Enable experimental built-in file system monitor
 
-Install [NodeJS](https://nodejs.org/en/download/current/) on your system. This should also install chocolatey. If it does not, install it manually. To install the final two dependancies, run:
+Install [NodeJS](https://nodejs.org/en/download/current/) on your system. This should also install [chocolatey](https://chocolatey.org/install). If it does not, install it manually. To install the final two dependancies, run:
 
 ```sh
-npm install --global yarn
+iwr https://get.pnpm.io/install.ps1 -useb | iex
 choco install make
 ```
 
